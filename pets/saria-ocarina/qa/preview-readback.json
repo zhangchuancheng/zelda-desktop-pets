@@ -1,0 +1,53 @@
+{
+  "source_sha256": "150185ea10cfc61f35b4bb1bf4d70e1e9b2de913f2759e5d0ebe56961826a71d",
+  "checks": {
+    "all-states.gif": [
+      73,
+      11400
+    ],
+    "failed.gif": [
+      8,
+      1220
+    ],
+    "idle-jump-idle.gif": [
+      17,
+      3040
+    ],
+    "idle.gif": [
+      6,
+      1100
+    ],
+    "jumping.gif": [
+      5,
+      840
+    ],
+    "look-loop.gif": [
+      16,
+      2560
+    ],
+    "review.gif": [
+      6,
+      1030
+    ],
+    "running-left.gif": [
+      8,
+      1060
+    ],
+    "running-right.gif": [
+      8,
+      1060
+    ],
+    "running.gif": [
+      6,
+      820
+    ],
+    "waiting.gif": [
+      6,
+      1010
+    ],
+    "waving.gif": [
+      4,
+      700
+    ]
+  }
+}

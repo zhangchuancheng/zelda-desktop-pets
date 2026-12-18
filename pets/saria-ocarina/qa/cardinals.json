@@ -1,0 +1,61 @@
+{
+  "ok": true,
+  "strip": "qa/cardinal-padded.png",
+  "directions": [
+    "000",
+    "090",
+    "180",
+    "270"
+  ],
+  "errors": [],
+  "anchors": [
+    {
+      "direction": "000",
+      "source_box": [
+        0,
+        0,
+        543,
+        740
+      ],
+      "used_pixels": 136139,
+      "edge_pixels": 2,
+      "output": "qa/cardinals/000.png"
+    },
+    {
+      "direction": "090",
+      "source_box": [
+        543,
+        0,
+        1086,
+        740
+      ],
+      "used_pixels": 133525,
+      "edge_pixels": 0,
+      "output": "qa/cardinals/090.png"
+    },
+    {
+      "direction": "180",
+      "source_box": [
+        1086,
+        0,
+        1629,
+        740
+      ],
+      "used_pixels": 138195,
+      "edge_pixels": 6,
+      "output": "qa/cardinals/180.png"
+    },
+    {
+      "direction": "270",
+      "source_box": [
+        1629,
+        0,
+        2172,
+        740
+      ],
+      "used_pixels": 139273,
+      "edge_pixels": 2,
+      "output": "qa/cardinals/270.png"
+    }
+  ]
+}

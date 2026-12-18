@@ -1,0 +1,117 @@
+{
+  "directions": [
+    {
+      "label": "000",
+      "expected": "up",
+      "observed": "正上方",
+      "evidence": "双眼看向上眼睑，鼻尖居中，下颌抬起，颈部可见，左右耳展开。",
+      "verdict": "pass"
+    },
+    {
+      "label": "022.5",
+      "expected": "up-right",
+      "observed": "仰视偏右",
+      "evidence": "下巴仍高，瞳孔和鼻尖朝画面右上略偏，画面左耳开始更大。",
+      "verdict": "pass"
+    },
+    {
+      "label": "045",
+      "expected": "up-right",
+      "observed": "向右上看",
+      "evidence": "抬起的眼睛继续向右，鼻尖偏右，右耳逐渐藏到发梢后。",
+      "verdict": "pass"
+    },
+    {
+      "label": "067.5",
+      "expected": "up-right",
+      "observed": "向右略向上",
+      "evidence": "侧脸轮廓明显，目光仍略高于眼睛中线，下颌尚抬起。",
+      "verdict": "pass"
+    },
+    {
+      "label": "090",
+      "expected": "right",
+      "observed": "侧看画面右方",
+      "evidence": "鼻尖和瞳孔均向右，近侧左耳完整展开，眼线放平。",
+      "verdict": "pass"
+    },
+    {
+      "label": "112.5",
+      "expected": "down-right",
+      "observed": "向右略向下",
+      "evidence": "眼线比正右明显降低，鼻梁下转，头顶发箍露出较多。",
+      "verdict": "pass"
+    },
+    {
+      "label": "135",
+      "expected": "down-right",
+      "observed": "向右下看",
+      "evidence": "鼻尖右移同时贴近陶笛，双眼看向右下方，近侧耳朵保持展开。",
+      "verdict": "pass"
+    },
+    {
+      "label": "157.5",
+      "expected": "down-right",
+      "observed": "低头稍偏右",
+      "evidence": "下巴靠近衣领，瞳孔朝下且露出朝右的鼻尖，画面左耳仍较大。",
+      "verdict": "pass"
+    },
+    {
+      "label": "180",
+      "expected": "down",
+      "observed": "向正下方看陶笛",
+      "evidence": "头顶面积最大，鼻尖位于陶笛中间上方，双耳对称，目光下垂。",
+      "verdict": "pass"
+    },
+    {
+      "label": "202.5",
+      "expected": "down-left",
+      "observed": "低头略偏左",
+      "evidence": "下巴靠近衣领，鼻尖左偏，画面右耳露出更多，瞳孔朝左下。",
+      "verdict": "pass"
+    },
+    {
+      "label": "225",
+      "expected": "down-left",
+      "observed": "看向左下方",
+      "evidence": "额头朝左下，鼻尖继续向左，眼珠低于眼窝中心。",
+      "verdict": "pass"
+    },
+    {
+      "label": "247.5",
+      "expected": "down-left",
+      "observed": "左偏下",
+      "evidence": "鼻尖和目光偏左，脸部尚朝下，能见较多头顶和发带。",
+      "verdict": "pass"
+    },
+    {
+      "label": "270",
+      "expected": "left",
+      "observed": "平视画面左方",
+      "evidence": "双眼平视左边，鼻尖靠近面部左侧轮廓，右耳完全展开。",
+      "verdict": "pass"
+    },
+    {
+      "label": "292.5",
+      "expected": "up-left",
+      "observed": "向左略向上",
+      "evidence": "下颌抬起，眼睛离开水平位置朝左上看，鼻尖仍靠左。",
+      "verdict": "pass"
+    },
+    {
+      "label": "315",
+      "expected": "up-left",
+      "observed": "仰头看左上方",
+      "evidence": "明显抬下巴，颈部露出，瞳孔向左上，右耳比左耳更大。",
+      "verdict": "pass"
+    },
+    {
+      "label": "337.5",
+      "expected": "up-left",
+      "observed": "仰头稍偏左",
+      "evidence": "鼻尖接近中央仍略偏左，瞳孔上移且向左，下颌明显抬起。",
+      "verdict": "pass"
+    }
+  ],
+  "continuityReview": "查看标注图、原尺寸转头 GIF 和回读帧。157.5 至 180 及 337.5 至 000 两处像素差异稍大，来自偏侧脸转为正面时的耳朵、头发和面部透视变化。相邻外框中心位移分别 3.04 与 5.52 像素，面积比 1.03 与 1.00，靴子落点和手中乐器保持稳定。视线连贯，无逆转或裁边。"
+}
